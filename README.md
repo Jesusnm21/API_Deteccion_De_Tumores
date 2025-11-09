@@ -74,7 +74,7 @@ El sistema estará disponible en:
 
 - Abre tu navegador en http://localhost:8000/.
 
-- En la interfaz principal, selecciona y carga un archivo CSV (por ejemplo, data_mask.csv) que contenga las rutas de las imágenes de resonancia magnética cerebral y sus máscaras correspondientes. (Dataset Utilizado)[https://drive.google.com/drive/folders/1XVkRuSvtyj-4sWz8OBnsPhsD-C6zncnU?usp=drive_link]
+- En la interfaz principal, selecciona y carga un archivo CSV (por ejemplo, data_mask.csv) que contenga las rutas de las imágenes de resonancia magnética cerebral y sus máscaras correspondientes. [Dataset Utilizado](https://drive.google.com/drive/folders/1XVkRuSvtyj-4sWz8OBnsPhsD-C6zncnU?usp=drive_link)
 
 **Nota:** cambiar ruta del dataset en el archvio brain_models.py
 
@@ -164,7 +164,9 @@ Al presionar el botón “Ejecutar Modelos”, la interfaz lanza el entrenamient
 ### 👨‍💻 Autor
 
 Desarrollado por: Jesús Navarrete Martínez
+
 Proyecto: 🧠 API de Detección y Segmentación de Tumores Cerebrales
 Licencia: MIT
+
 
 📘 “Reducir dimensiones no significa perder información, sino descubrir lo esencial que hace que los datos hablen.”
